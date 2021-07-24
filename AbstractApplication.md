@@ -4,7 +4,9 @@ An AbstractApplication provides a more abstracted way to deal with command line 
 If the `Run` method is executed, you will still have to implement the different execution paths depending on the selected `StartOptionGroup` and groupless `StartOptions` yourself.
 
 ## Implementation
-
+```csharp
+public class AbstractApplication
+```
 ### Constructor
 Default constructor that has to be overridden
 
