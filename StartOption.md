@@ -39,4 +39,5 @@ This constructor is only used internally by `StartOptionBuilder`
 |`public T GetValue<T>()`|Returns the value of the `StartOption` if the parser assigned one to it, otherwise, the default value of Type T will be returned|
 |`internal void ParseSingleValue(string)`|Parses the value string the parser assigned to the `StartOption` into a single value|
 |`internal void ParseMultipleValues(string[])`|Parses the value string the parser assigned to the `StartOption` into multiple values|
-*Note:* A `StartOption` can use custom `IStartOptionValueParser`s to parse values. There are also a few predefined parsers available.
+
+**Note:** A `StartOption` can use custom `IStartOptionValueParser`s to parse its values. Further info: [[https://github.com/lunardoggo/StartOptions/wiki/IStartOptionValueParser]]
