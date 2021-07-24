@@ -40,4 +40,4 @@ This constructor is only used internally by `StartOptionBuilder`
 |`internal void ParseSingleValue(string)`|Parses the value string the parser assigned to the `StartOption` into a single value|
 |`internal void ParseMultipleValues(string[])`|Parses the value string the parser assigned to the `StartOption` into multiple values|
 
-**Note:** A `StartOption` can use custom `IStartOptionValueParser`s to parse its values. Further info: [[https://github.com/lunardoggo/StartOptions/wiki/IStartOptionValueParser]]
+**Note:** A `StartOption` can use custom `IStartOptionValueParser`s to parse its values. Further info: [StartOptionValueParsers](https://github.com/lunardoggo/StartOptions/wiki/IStartOptionValueParser)
