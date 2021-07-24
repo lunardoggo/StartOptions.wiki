@@ -8,7 +8,7 @@ If the `Run` method is executed, you will still have to implement the different 
 ### Constructor
 Default constructor that has to be overridden
 
-### Methods & Properties
+### Methods
 |Sitnature|Description|
 |---|---|
 |`public virtual void Run(string[])`|Interface between the calling method and the console parameter parsing|
