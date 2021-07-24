@@ -1,7 +1,7 @@
 ## What is it?
 An AbstractApplication provides a more abstracted way to deal with command line parameters by handling the parsing of the parameters. If you use a class derived from AbstractApplication, you just have to provide all possible StartOptionGroups and StartOptions. The input will be processed in the background and will call either the `PrintHelpPage` or `Run` method depending if the user selected a `HelpOption` or not.
 
-If the `Run` method is executed, you will still have to implement the different execution paths depending on the selected `StartOptionGroup` and groupless `StartOptions` yourself.
+If the `Run` method is executed, you will still have to implement the different execution paths depending on the selected [StartOptionGroup](https://github.com/lunardoggo/StartOptions/wiki/StartOptionGroup) and groupless [StartOptions](https://github.com/lunardoggo/StartOptions/wiki/StartOption) yourself.
 
 ## Implementation
 ```csharp
