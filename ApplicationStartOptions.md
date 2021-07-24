@@ -4,6 +4,9 @@ An instance of `ApplicationStartOptions` is used by a `StartOptionParser` and co
 **Note:** Make sure, you don't reuse neither short nor long start option names from the groupless `StartOption`s as the name of a `StartOptionGroup` or its subordinate `StartOption`s. Because in this case the parser won't be able to decide if an occurance of a duplicate should be assigned to a groupless `StartOption` or to the `StartOptionGroup`, a `NameConflictException` will be thrown.
 
 ## Implementation
+```csharp
+public class ApplicationStartOptions
+```
 ### Constructors
 |Signature|Description|
 |---|---|
