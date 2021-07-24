@@ -1,5 +1,5 @@
 ## What is it?
-A `StartOption` represents a command line parameter the `StartOptionParser` should be able to parse, they can either be groupless or included in a `StartOptionGroup`. Instances of this class can only built by a `StartOptionBuilder`.
+A `StartOption` represents a command line parameter the `StartOptionParser` should be able to parse, they can either be groupless or included in a `StartOptionGroup`. Instances of this class can only built by using a `StartOptionBuilder`.
 
 `StartOption`s have a short and long name, with default `StartOptionParserSettings` they are used like this:
 
