@@ -1,7 +1,7 @@
 ## What is it?
 A `StartOption` represents a command line parameter the `StartOptionParser` should be able to parse, they can either be groupless or included in a `StartOptionGroup`. Instances of this class can only built by using a `StartOptionBuilder`.
 
-`StartOption`s have a short and long name, with default `StartOptionParserSettings` they are used like this:
+`StartOption`s have a short and long name, with default [StartOptionParserSettings](https://github.com/lunardoggo/StartOptions/wiki/StartOptionParserSettings) they are used like this:
 
 **long name "optionname":**
 ```bash
