@@ -9,11 +9,12 @@ public class StartOptionParserSettings : IClonable<StartOptionParserSettings>
 ### Properties
 |Signature|Description|Default|
 |---|---|---|
-|`public bool ThrowErrorOnUnknownOption { get; set; }`|Flag, whether an `UnknownOptionNameException` should be thrown if the user provides a unknown/undefined `StartOption`|true|;
-|`public string ShortOptionNamePrefix { get; set; }`|Prefix of short `StartOption`/`StartOptionGroup` names|"-"|;
+|`public bool ThrowErrorOnUnknownOption { get; set; }`|Flag, whether an `UnknownOptionNameException` should be thrown if the user provides a unknown/undefined `StartOption { get; set; }`|true|;
+|`public string ShortOptionNamePrefix`|Prefix of short `StartOption`/`StartOptionGroup` names|"-"|;
 |`public string LongOptionNamePrefix { get; set; }`|Prefix of long `StartOption`/`StartOptionGroup` names|"--"|;
 |`public char MultipleValueSeparator { get; set; }`|Separator of multiple `StartOption` values|','|;
 |`public char OptionValueSeparator { get; set; }`|Separator between `StartOption` name and value|'='|;
+|`public bool RequireStartOptionGroup { get; set; }`|Flag, whether an `OptionRequirementException` should be thrown if the user didn't provide a `StartOptionGroup` in the commandline parameters|false|
 
 ### Methods
 |Signature|Description|
