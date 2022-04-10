@@ -1,5 +1,5 @@
 ## What is it?
-A StartOptionAttribute is an attribute you can use to decorate constructor parameters with in order to define a `StartOption` for your application. This attribute only is useful if you use the command-based approach with a [CommandApplication](https://github.com/lunardoggo/StartOptions/wiki/CommandApplication).
+StartOptionAttribute is an attribute you can use to decorate constructor parameters with in order to define a `StartOption` for your application. This attribute only is useful if you use the command-based approach with a [CommandApplication](https://github.com/lunardoggo/StartOptions/wiki/CommandApplication).
 
 ## Implementation
 ```csharp
@@ -24,6 +24,7 @@ public StartOptionAttribute(string longName, string shortName)
 
 
 ## Example
+Note: `StartOption`s are only contained in the [StartOptionGroup](https://github.com/lunardoggo/StartOptions/wiki/StartOptionGroup) if [StartOptionGroup.IsGrouplessOption](https://github.com/lunardoggo/StartOptions/wiki/StartOptionAttribute) is set to `false`.
 
 ```csharp
 public class BasicMockCommand : IApplicationCommand
