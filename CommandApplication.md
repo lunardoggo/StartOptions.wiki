@@ -1,7 +1,7 @@
 ## What is it?
 An CommandApplication provides a more abstracted way to deal with command line parameters by handling the parsing of the parameters by utilizing attributes. If you use a class derived from CommandApplication, you just have to provide all possible commands your application supports. The input will be processed in the background and will call either the `PrintHelpPage` or `Run` method depending if the user selected a `HelpOption` or not.
 
-The `Run` method will automatically instantiate and execute the command associated with the `StartOptionGroup` provided by the user/cli parameters.
+The `Run` method will automatically instantiate and execute the command associated with the [StartOptionGroup](https://github.com/lunardoggo/StartOptions/wiki/StartOptionGroup) provided by the user/cli parameters.
 
 ## Implementation
 ```csharp
