@@ -1,11 +1,21 @@
 Welcome to the StartOptions wiki!
 
-## Basic topics
+## Command-based approach
+* [CommandApplication](https://github.com/lunardoggo/StartOptions/wiki/CommandApplication)
+* [StartOptionValueParserRegistry](https://github.com/lunardoggo/StartOptions/wiki/StartOptionValueParserRegistry)
+* [StartOptionGroupAttribute](https://github.com/lunardoggo/StartOptions/wiki/StartOptionGroupAttribute)
+* [StartOptionAttribute](https://github.com/lunardoggo/StartOptions/wiki/StartOptionAttribute)
+
+## Builder-based approach
 * [AbstractApplication](https://github.com/lunardoggo/StartOptions/wiki/AbstractApplication)
+* [StartOptionBuilder](https://github.com/lunardoggo/StartOptions/wiki/StartOptionBuilder)
+* [StartOptionGroupBuilder](https://github.com/lunardoggo/StartOptions/wiki/StartOptionGroupBuilder)
+
+## General topics
 * [ApplicationStartOptions](https://github.com/lunardoggo/StartOptions/wiki/ApplicationStartOptions)
 * [StartOptionParserSettings](https://github.com/lunardoggo/StartOptions/wiki/StartOptionParserSettings)
 * [StartOptions](https://github.com/lunardoggo/StartOptions/wiki/StartOption)
-* [StartOptionBuilders](https://github.com/lunardoggo/StartOptions/wiki/StartOptionBuilder)
 * [StartOptionGroups](https://github.com/lunardoggo/StartOptions/wiki/StartOptionGroup)
-* [StartOptionGroupBuilders](https://github.com/lunardoggo/StartOptions/wiki/StartOptionGroupBuilder)
 * [StartOptionValueParsers](https://github.com/lunardoggo/StartOptions/wiki/IStartOptionValueParser)
+* [StartOptionParser](https://github.com/lunardoggo/StartOptions/wiki/StartOptionParser)
+* [HelpOptions](https://github.com/lunardoggo/StartOptions/wiki/HelpOptions)
