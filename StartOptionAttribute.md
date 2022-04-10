@@ -1,5 +1,5 @@
 ## What is it?
-StartOptionAttribute is an attribute you can use to decorate constructor parameters with in order to define a `StartOption` for your application. This attribute only is useful if you use the command-based approach with a [CommandApplication](https://github.com/lunardoggo/StartOptions/wiki/CommandApplication).
+StartOptionAttribute is an attribute you can use to decorate constructor parameters with in order to define a `StartOption` for your application. This attribute only is useful if you use the command-based approach in combination with a [CommandApplication](https://github.com/lunardoggo/StartOptions/wiki/CommandApplication).
 
 ## Implementation
 ```csharp
