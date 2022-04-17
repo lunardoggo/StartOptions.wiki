@@ -11,4 +11,4 @@ public interface IHelpPagePrinter
 |---|---|
 |`public void Print(StartOptionParserSettings settings, IEnumerable<HelpOption> helpOptions, IEnumerable<StartOptionGroup> groups, IEnumerable<StartOption> grouplessOptions)`|Prints the help page. The output of the page depends on the implementation|
 
-The library already ships with an implementation for you to use that prints the help page to the console: `ConsoleHelpPrinter`
+The library already ships with an implementation for you to use called `ConsoleHelpPrinter` that prints the help page to the console.
