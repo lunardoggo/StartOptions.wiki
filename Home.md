@@ -2,9 +2,11 @@ Welcome to the StartOptions wiki!
 
 ## Command-based approach
 * [CommandApplication](https://github.com/lunardoggo/StartOptions/wiki/CommandApplication)
+* [ApplicationCommands](https://github.com/lunardoggo/StartOptions/wiki/IApplicationCommand)
 * [StartOptionValueParserRegistry](https://github.com/lunardoggo/StartOptions/wiki/StartOptionValueParserRegistry)
 * [StartOptionGroupAttribute](https://github.com/lunardoggo/StartOptions/wiki/StartOptionGroupAttribute)
 * [StartOptionAttribute](https://github.com/lunardoggo/StartOptions/wiki/StartOptionAttribute)
+* [DependencyProviders](https://github.com/lunardoggo/StartOptions/wiki/DependencyProvider)
 
 ## Builder-based approach
 * [AbstractApplication](https://github.com/lunardoggo/StartOptions/wiki/AbstractApplication)
@@ -19,3 +21,4 @@ Welcome to the StartOptions wiki!
 * [StartOptionValueParsers](https://github.com/lunardoggo/StartOptions/wiki/IStartOptionValueParser)
 * [StartOptionParser](https://github.com/lunardoggo/StartOptions/wiki/StartOptionParser)
 * [HelpOptions](https://github.com/lunardoggo/StartOptions/wiki/HelpOptions)
+* [HelpPagePrinters](https://github.com/lunardoggo/StartOptions/wiki/IHelpPagePrinter)
