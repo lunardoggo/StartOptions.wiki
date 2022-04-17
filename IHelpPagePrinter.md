@@ -1,5 +1,5 @@
 ## What is it?
-A `IHelpPagePrinter` provides a common interface for printing help pages for your application if your user used a [HelpOption](https://github.com/lunardoggo/StartOptions/wiki/HelpOptions) in the provided command line arguments.
+`IHelpPagePrinter` provides a common interface for printing help pages for your application if your user used a [HelpOption](https://github.com/lunardoggo/StartOptions/wiki/HelpOptions) in the provided command line arguments.
 
 ## Implementation
 ```csharp
