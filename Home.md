@@ -6,6 +6,8 @@ Welcome to the StartOptions wiki!
 * [StartOptionValueParserRegistry](https://github.com/lunardoggo/StartOptions/wiki/StartOptionValueParserRegistry)
 * [StartOptionGroupAttribute](https://github.com/lunardoggo/StartOptions/wiki/StartOptionGroupAttribute)
 * [StartOptionAttribute](https://github.com/lunardoggo/StartOptions/wiki/StartOptionAttribute)
+* [GrouplessStartOptionAttribute](https://github.com/lunardoggo/StartOptions/wiki/GrouplessStartOptionAttribute)
+* [GrouplessStartOptionAttributeReference](https://github.com/lunardoggo/StartOptions/wiki/GrouplessStartOptionAttributeReference)
 * [DependencyProviders](https://github.com/lunardoggo/StartOptions/wiki/DependencyProvider)
 
 ## Builder-based approach
